@@ -39,7 +39,7 @@ subprojects {
 
     dependencies {
         /* General */
-        val lombok = "1.18.42"
+        val lombok = "1.18.46"
         compileOnly("org.projectlombok:lombok:$lombok")
         annotationProcessor("org.projectlombok:lombok:$lombok")
         testCompileOnly("org.projectlombok:lombok:$lombok")
